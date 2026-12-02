@@ -1,0 +1,6 @@
+{
+  "name": "CentOS 7.9 Custom",
+  "build": {
+    "dockerfile": "Dockerfile"
+  }
+}
